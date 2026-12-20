@@ -1,0 +1,13 @@
+{
+  "name": "memeloop-fight",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "start": "node dev.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.0"
+  }
+}
