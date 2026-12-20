@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#101016" />
+    <title>MemeLoop • میم‌لوپ</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="preload"
+      href="/fa.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <button class="brand" data-action="last">
+          <img src="/logo.svg" alt="" /><b dir="ltr">Meme<span>Loop</span></b>
+        </button>
+        <div id="stats"></div>
+        <div class="tools">
+          <button class="outline" data-action="board" id="rank"></button
+          ><button id="help" title="راهنمای بازی" data-action="help"></button
+          ><button
+            class="avatar"
+            data-action="me"
+            aria-label="امتیاز من"
+          ></button>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section id="track"></section>
+      <div id="grid">
+        <article id="focus"></article>
+        <aside>
+          <section id="unlock"></section>
+          <section id="best"></section>
+        </aside>
+      </div>
+      <footer>
+        <span>میم‌لوپ · نسخه‌ی آزمایشی</span
+        ><span id="notice">۱۸ میم اول و رأی‌های اولیه نمونه‌اند.</span>
+      </footer>
+    </main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
